@@ -1,0 +1,28 @@
+{
+  "name": "runtime-creator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "prestart": "npm run build",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "demo:dummy": "bash scripts/demo-dummy-app.sh",
+    "demo:github": "bash scripts/demo-github-issue.sh"
+  },
+  "dependencies": {
+    "@fastify/multipart": "^9.0.3",
+    "adm-zip": "^0.5.16",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}
